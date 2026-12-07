@@ -6,7 +6,7 @@ Estrutura do deploy funcional da **Tech Store**, publicada de graça: o **fronte
 
 > ⚠️ **Aviso importante sobre os dados:** o plano gratuito do Render usa disco efêmero. **O banco volta vazio a cada redeploy, reinício ou hibernação, e as vendas ou cadastros feitos pelo site somem.** Para que a loja nunca abra sem produtos, o backend recria automaticamente 4 produtos de demonstração sempre que o banco está vazio. Veja os detalhes na [seção 8](#8-persistência-de-dados-e-limitações-do-plano-gratuito).
 
----
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Sumário
 
@@ -286,3 +286,5 @@ Isso é adequado para demonstração e entrega de trabalho acadêmico. Para guar
 - Cloudflare Pages — imagem de build e `NODE_VERSION`: <https://developers.cloudflare.com/pages/configuration/build-image/>
 - Cloudflare Pages — configuração de build: <https://developers.cloudflare.com/pages/configuration/build-configuration/>
 - Vite — variáveis de ambiente (`VITE_*`): <https://vite.dev/guide/env-and-mode>
+
+---
